@@ -465,7 +465,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 614566,"R. Dr. Bento Teobaldo Ferraz","Ref.: Passagem Sob O Vd Antártica / Av. Jorn.aloysio Biondi",-23.524505,-46.670378
 614567,"R. Dr. Edgard Theotonio Santana, 423","Ref.: Ao Lado Da Empresa 'teleperformance'",-23.515934,-46.676078
 614568,"Av. Mário De Andrade","Ref.: Av. Antártica / R. Prof. Abrahão Berezin",-23.525749,-46.671321
-614570,"Av. Nação Madureira","Ref.: Av. Nicolas Bôer / R. Dois",-23.522048,-46.679609
+614570,"Ac. Via Lateral Vd. Pompeia","Ref.: Av. Nicolas Bôer / R. Dois",-23.522048,-46.679609
 614571,"R. Júlio Gonzalez, 132","Ref.: Av. Antártica",-23.526120,-46.671424
 614572,"R. Tagipuru, 917","Ref.: Rua Deputado Salvador Julianelli",-23.527099,-46.669233
 614573,"Av. Mq. De São Vicente, 1771","Ref.: Pça. Pascoal Martins",-23.519327,-46.675348
@@ -475,7 +475,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 614583,"Terminal Barra Funda Lado Sul Plat. B","",-23.526276,-46.667270
 614584,"Parada 2 - Quirino Dos Santos - B/C","Av. Mq. De São Vicente, 355",-23.522158,-46.663299
 614586,"R. Gustav Willi Borghoff, 480","Ref.: Igreja Batista Água Branca",-23.524509,-46.675117
-614590,"Av. Nação Madureira, 150","Ref.: Rua B (p. Indl. Tomás Edson-bfu) / Pça. Francisco Servas",-23.522776,-46.679312
+614590,"Ac. Via Lateral Vd. Pompeia, 150","Ref.: Rua B (p. Indl. Tomás Edson-bfu) / Pça. Francisco Servas",-23.522776,-46.679312
 614602,"Av. Lateral Do Viad. Antártica, 58","Ref.: R. Robert Bosch",-23.524391,-46.670804
 614603,"R. Achilles Orlando Curtolo, 147","",-23.521858,-46.670074
 614606,"Palmeiras - Barra Funda","",-23.525282,-46.667175
@@ -518,7 +518,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 810604,"Av. Cdssa. Elisabeth De Robiano, 1256","Ref.: Rua João Jorge -- Senai",-23.527320,-46.565489
 810605,"R. Behring, 236","Ref.: Rua Julio Cesar Da Silva/rua Joaquim Carlos",-23.536282,-46.605720
 810606,"R. Pimenta Bueno, 70","Ref.: Av Celso Garcia/ R Conselheiro Cotegipe",-23.537352,-46.588048
-810607,"R. Ulisses Cruz, 85","R. Ulisses Cruz, 85 Ref.: Etec Parque Belém",-23.534620,-46.584707
 810608,"R. Cons. Cotegipe, 101","",-23.538411,-46.592581
 810610,"R. Pe. Adelino, 273","Ref.: Largo Ubirajara",-23.545368,-46.591179
 810612,"Av. Alcântara Machado, 4290","Ref.: Av. Alvaros Ramos",-23.542954,-46.584677
@@ -832,6 +831,8 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 1313577,"R. Dos Patis, 676","",-23.473740,-46.659098
 1313579,"R. Vinte E Oito De Janeiro, 119","Ref.: Rua Maria De São José Cunha",-23.468755,-46.657053
 1313581,"R. Mendonca Júnior, 78","Ref.: R. Diógenes Giunchetti Rosin / R. Henrique De Brito",-23.480885,-46.661757
+1313583,"Av. Imirim, 3397","",-23.479816,-46.659270
+1313584,"Av. Imirim, 3446","Ref.: R. Paulo Ravelli / R. Manuel Pita",-23.479617,-46.659393
 1405614,"R. Pres. Soares Brandão, 250","",-23.566527,-46.606035
 1405624,"R. Clímaco Barbosa, 659","Ref.: Rua Alexandrino Da Silva Bueno",-23.565965,-46.614604
 1405646,"R. Eng. Prudente, 35","Ref.: Rua Dr. José Maria Azevedo",-23.571646,-46.616507
@@ -916,7 +917,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 1603300,"R. David Eid, 1057","Ref.: Rua Do Shopping Interlagos",-23.678613,-46.670648
 1603302,"R. Eng. Domicio De L. Pacheco E Silva, 501","Ref.: Rua Estanislau",-23.683427,-46.678523
 1603305,"Pça. Camafeu","Pça. Camafeu Ref.: Estacão Jurubatuba - Cptm",-23.677866,-46.701592
-1603306,"R. Eng. Allyrio Hugueney De Mattos, 195","R. Eng. Allyrio Hugueney De Mattos, 195 Ref.: Rua Sgto. Geraldo Santana -- Colégio Santa Maria",-23.662635,-46.680869
 1603307,"Av. Nsa. Sra. Do Sabará, 4090","Ref.: Rua Tabaré / Rua Cárida",-23.689087,-46.679918
 1603308,"R. Sg. Geraldo Sant´ana, 683","Ref.: Rua Sg. Manoel Barbosa Da Silva",-23.663284,-46.684545
 1603309,"R. Sg. Geraldo Sant´ana, 766","Ref.: Rua Brazil Ferreira Martins",-23.663422,-46.683944
@@ -1186,6 +1186,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 1814744,"R. Londres, 612","Ref.: Rua Serra Branca/rua Julio Marceliono De Faria",-23.509674,-46.534945
 1814745,"R. Francisco Damante, 46","Ref.: Rua Serra Branca/rua Julio Marcelino De Faria",-23.509434,-46.534533
 1814746,"R. Dr. Assis Ribeiro, 2352","Ref.: Rua Ilha Da Figueira/rua Miguel Garcia",-23.500357,-46.531080
+1814747,"R. Serra Verde, 157","Ref.: Rua Col . Leopoldina",-23.491671,-46.501940
 1900836,"Av. Ellis Maas, 123","Ref.: Metrô Capão Redondo",-23.661590,-46.768800
 1900851,"R. Paulino Vital De Morais, 563","Ref.: R Analia Dolacio Albino",-23.663132,-46.762710
 1900852,"R. Dr. Benedito Matarazzo, 251","Ref.: Rua Paulino Vital De Morais/rua Itajai Mirim",-23.663782,-46.763467
@@ -1314,7 +1315,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 1903996,"Terminal Capelinha - Desemb. Plat 6, 1","Term. Capelinha - Desemb. Plat 6, 1 Ref.: Tcp - Plat. 6 - Pmd 35 (ts 6837-10)",-23.654732,-46.763113
 1903997,"Terminal Capelinha - Desemb. Plat 6, 1","Term. Capelinha - Desemb. Plat 6, 1 Ref.: Tcp - Plat. 6 - Pmd 36 (ts 6818-10)",-23.654598,-46.763290
 1903998,"Av. Antônio José Bentes, 627","Ref.: R. Dos Saveiros",-23.665194,-46.789234
-1903999,"R. Henrique San Mindlin, 1857","Ref.: Rua Esmoriz",-23.680056,-46.782305
+1903999,"R. Henrique Sam Mindlin, 1857","Ref.: Rua Esmoriz",-23.680056,-46.782305
 1904000,"R. Atos Tomás Ferraciu, 330","Ref.: Rua Antônio Faria",-23.671007,-46.769899
 1904001,"R. Nicola Aracri, 904","Ref.: Rua Antônio Forlenza",-23.673090,-46.793635
 1904002,"Av. D. Rodrigo Sanches, 1283","Ref.: Rua Leça",-23.661223,-46.791291
@@ -1334,7 +1335,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 1904018,"R. Ilha Maiorca, 1002","Ref.: Rua Feitiço Da Vila",-23.690277,-46.793700
 1904019,"R. Serra Dos Dois Irmãos, 144","",-23.665024,-46.788148
 1904020,"R. Valter Airosa Flaquer, 352","",-23.675538,-46.789720
-2008961,"Av. Dezenove De Janeiro, 643","Ref.: 643 Term Vila Carrao",-23.557393,-46.523921
+2008961,"Av. Dezenove De Janeiro, 643","Ref.: 643 Term Vila Carrao",-23.557538,-46.523977
 2009049,"R. Taubaté, 336","Ref.: R Renato Rinaldi",-23.554339,-46.531699
 2009067,"R. Lutécia, 1227","Ref.: R. Do Córrego / R. Ranieri Giovanni Baptista Pitorri",-23.554367,-46.543293
 2009087,"Av. Cons. Carrão, 0","Ref.: 2580 R Zambeze",-23.548645,-46.537346
@@ -1414,6 +1415,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 2113428,"Av. Profa. Ida Kolb","",-23.509566,-46.664324
 2113432,"Av. Imirim, 2601","Ref.: R. Mandiba",-23.484259,-46.653492
 2113433,"R. Sta. Eudóxia, 27","Ref.: Av. Casa Verde",-23.502119,-46.651018
+2113434,"Av. Imirim, 2388","Ref.: Rua São Norberto (oposto)",-23.486035,-46.652924
 2201655,"Av. Ângelo Cristianini, 1570","Ref.: Rua Guaicuri",-23.691880,-46.644188
 2201656,"Av. Ângelo Cristianini, 1334","Ref.: Rua Olegario Paiva",-23.689608,-46.643561
 2202289,"R. Giuseppe Boschi, 49","Ref.: Travessa Bauru",-23.684619,-46.645156
@@ -1650,7 +1652,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 2404267,"Av. Alziro Zarur, 210","Ref.: R. Cravo Da Índia / R. Caetano Basso",-23.562362,-46.482961
 2404271,"R. Januário Da Costa, 215","Ref.: R Ipiabas",-23.575377,-46.496975
 2404272,"R. Ernani Fornari, 26","Ref.: R Astolfo Marques",-23.575177,-46.496246
-2404281,"R. João Chagas, 57","Ref.: R Elza Dos Anjos Neves",-23.567660,-46.494185
+2404281,"R. João Chagas, 67","Ref.: R Elza Dos Anjos Neves",-23.567742,-46.493998
 2404633,"Av. Dos Latinos, 569","Ref.: R Carapana",-23.572464,-46.500430
 2408261,"R. Adolfo Lima Barros, 93","Ref.: Rua Angelo Arlotti",-23.560102,-46.481202
 2408268,"Pça. Valdemar Bassi, 58","Ref.: R Alfredo Pimenta",-23.561087,-46.491120
@@ -2200,7 +2202,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 2914635,"Av. Tomás Rabelo E Silva, 12","Av. Tomás Rabelo E Silva, 12 Ref.: Rua Manoel De Souza Azevedo",-23.473927,-46.702922
 2914637,"R. Rio Verde, 1057","Ref.: Rua Jamari",-23.488411,-46.705007
 2914641,"Upa 21 De Junho","Av. João Paulo Primeiro, 344 Ref.: Pça. Pe. Achilles Silvestri",-23.490716,-46.688890
-2914643,"Estr. Do Sabão, 1242","Ref.: R. José Antoniolli (oposto) - Viela (r. Domingos Francisco Lisboa)",-23.471269,-46.698208
 2914644,"Estr. Do Sabão, 1600","Ref.: R. Eurídice Bueno / R. Diogo Canteros Garcia",-23.468558,-46.697390
 2914645,"João Paulo I","",-23.493626,-46.691468
 2914646,"Freguesia Do Ó","",-23.501756,-46.693714
@@ -2272,7 +2273,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 3014767,"R. Nereu Bertini Magalhães, 574","Ref.: Rua Alziro Pinheiro Magalhães",-23.765914,-46.683697
 3014768,"R. Cel. João Cabanas, 1068","",-23.764066,-46.693017
 3014769,"R. Nereu Bertini Magalhães, 574","Ref.: Rua Alziro Pinheiro Magalhães",-23.765841,-46.683806
-3014778,"R. Jequirituba, 2600","R. Jequirituba, 2600 Ref.: Oposto A Rua Antolin Garcia",-23.741680,-46.683200
 3014784,"R. Prof. Aurélio Arroba Martins, 462","",-23.761830,-46.672721
 3014785,"R. Juvenal Crem, 186","",-23.751592,-46.695225
 3014786,"R. Júlio Gadda, 100","Ref.: Estrada De Cocaia",-23.748566,-46.669554
@@ -2875,8 +2875,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 3305956,"Terminal Sacomã - Plat. 7","",-23.603308,-46.602434
 3305957,"R. Dos Patriotas, 301","Ref.: Museu Do Ipiranga",-23.583489,-46.608681
 3305958,"R. Gaspar Fernandes, 452","Ref.: Rua Pereira Nóbrega",-23.575474,-46.616232
-3305960,"Av. Pres. Wilson, 4200","Ref.: Rua Alm. Lobo",-23.589649,-46.593871
-3305961,"Av. Pres. Wilson, 4337","Ref.: Rua Floriano De Sá",-23.590516,-46.593005
+3305960,"Av. Pres. Wilson, 4200","Ref.: Rua Alm. Lobo",-23.589317,-46.594133
 3305962,"R. Auriverde, 203","Ref.: Rua Alm. Lobo",-23.590451,-46.595455
 3305963,"R. Auriverde, 332","Ref.: Rua Amadis",-23.591561,-46.595268
 3305964,"R. Aída, 198","Ref.: Rua Antônio Frederico",-23.597849,-46.594704
@@ -3251,7 +3250,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 3609032,"R. Aleia, 1027","Ref.: Av. Caititu",-23.522361,-46.462345
 3609033,"Av. Caititu, 1105","Ref.: Rua Da Paz",-23.521451,-46.460201
 3609034,"R. Maria Baumann Mendonca, 913","Ref.: Rua Marcelino Da Silva",-23.533304,-46.443054
-3609035,"R. Carlos Mazer, 416","Ref.: Acesso À Av. Jacu Pessego",-23.545671,-46.447913
+3609035,"R. Carlos Mazer, 416","Ref.: Acesso À Av. Jacu Pessego -- Condominio Safira",-23.545671,-46.447913
 3609040,"Av. Jacu-pêssego/nova Trabalhadores, 8101","Ref.: Rua São Francisco Do Piauí",-23.541496,-46.449283
 3609041,"R. Virgínia De Miranda, 512","Ref.: Rua São João Do Cariri",-23.524428,-46.449782
 3609042,"Av. Jacu-pêssego/nova Trabalhadores, 7697","Ref.: Rua Carlos Mazer",-23.545477,-46.447389
@@ -3385,7 +3384,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 3702451,"Av. Rodrigues Montemor, 280","",-23.662702,-46.647701
 3702469,"R. Cde. Moreira Lima, 722","Ref.: Rua Adelino Fontora",-23.659595,-46.661694
 3702643,"Av. Pedro Severino, 35","Ref.: Av Engarmando De Arruda Pereira",-23.632629,-46.644970
-3702644,"Av. Eng. Armando De Arruda Pereira, 457","",-23.633072,-46.644638
+3702644,"Av. Eng. Armando De Arruda Pereira, 457","Ref.: Rua Carlos Villalva / Av. Dr. Luís Rocha Miranda",-23.633072,-46.644638
 3702645,"Av. Eng. Armando De Arruda Pereira, 506","Ref.: Av Drluiz Da Rocha Miranda",-23.633384,-46.644262
 3702657,"Av. Dr. Hugo Beolchi, 590","",-23.630871,-46.641557
 3702662,"R. Humberto De Campos, 58","Ref.: Av Do Café",-23.631757,-46.637032
@@ -3981,7 +3980,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4203957,"Estr. Do Embu-guaçu, 10009","Estr. Do Embu-guaçu, 10009 Ref.: Rua Doriva Dos Santos Santana",-23.730423,-46.785723
 4203958,"R. Clamecy, 314","",-23.707177,-46.789000
 4203959,"Estr. Do Embu-guaçu, 600","Ref.: Tv Magondi",-23.736783,-46.789312
-4203960,"Estr. Da Baronesa, 1695","Estr. Da Baronesa, 1695 Ref.: R. Bonifácio Pasquali / Etec Jd. Ângela",-23.697364,-46.766299
 4203961,"R. Achairá, 1070","R. Achairá, 1070 Ref.: Rua Viela Dezenove",-23.697638,-46.795443
 4203962,"R. Achairá, 1070","R. Achairá, 1070 Ref.: Rua Viela Dezenove",-23.697712,-46.795521
 4203963,"R. Achairá, 1070","R. Achairá, 1070 Ref.: Rua Viela Dezenove",-23.697783,-46.795586
@@ -4062,7 +4060,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4312125,"Av. Félix Nascentes Pinto, 714","Ref.: Rua Domingos Trigueiros/rua Emílio Cardoso Aires",-23.476069,-46.422831
 4312127,"Av. Dr. José Artur Nova, 2748","Ref.: Rua Domingos Trigueiros",-23.475070,-46.424435
 4312128,"R. Ascenso Fernandes, 1452","Ref.: Rua Carlo Bibiena",-23.479192,-46.423999
-4312129,"Av. Oliveira Freire, 1712","Ref.: Rua Bela Vista De Minas/rua Sará - Sará",-23.484129,-46.418630
 4312130,"Av. Oliveira Freire, 1196","Ref.: Rua Ascenso Fernandes/rua Guaracapema",-23.484478,-46.423987
 4312131,"R. Carlo Bibiena, 29","Ref.: Rua Ascenso Fernandes/avenida Valle",-23.490545,-46.422753
 4312132,"R. Cirilo Alves Da Silva, 98","Ref.: Pça. Craveiro Do Campo",-23.478519,-46.418268
@@ -4070,6 +4067,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4312134,"R. Emílio Cardoso Aires, 268","Ref.: Avenida Felix Nascentes Pinto/avenidadoutor José Artur Nova",-23.474518,-46.423721
 4312137,"R. Sta. Davina, 985","Ref.: Rua Quipapá",-23.491459,-46.426811
 4312138,"R. Sta. Davina, 1014","Ref.: Rua Francisco Tancredi",-23.491577,-46.426468
+4312139,"Av. Oliveira Freire, 1426","Ref.: Rua São Gonçalo Do Rio Das Pedras",-23.484288,-46.421565
 4400566,"Faculdade De Saúde Pública Da USP","Av. Dr. Arnaldo, 715 Ref.: R Teodoro Sampaio",-23.553390,-46.672751
 4400580,"Transporte Coletivo Privado","R. Oscar Freire, 2395 Ref.: R Galeno De Almeida",-23.552577,-46.677569
 4400595,"R. Oscar Freire, 2035","Ref.: R Teodoro Sampaio",-23.555568,-46.675493
@@ -4285,6 +4283,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4504116,"R. Thereza Mouco De Oliveira, 523","",-23.653750,-46.747542
 4504117,"Av. Fim De Semana, 730","",-23.653993,-46.747429
 4504118,"Estr. De Itapecerica, 1189","",-23.645802,-46.746410
+4504119,"Estr. De Itapecerica, 1290","",-23.646477,-46.747120
 4504120,"R. Jorge Luiz Soares, 190","Ref.: Rua Inacio Dias Da Silva",-23.673919,-46.743585
 4604154,"R. Tomoichi Shimizu, 463","",-23.577467,-46.438759
 4604163,"Av. Jacu-pêssego/nova Trabalhadores, 3787","Ref.: Ruaguichi Shigueta",-23.589768,-46.442762
@@ -4339,7 +4338,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4614852,"R. Chubei Takagashi, 178","Ref.: Rua Paulo Gracindo / Rua Arature",-23.567933,-46.425986
 4614853,"R. Chubei Takagashi, 171","Ref.: Rua Paulo Gracindo / Rua Arature",-23.566976,-46.426634
 4614854,"R. Chubei Takagashi, 14","Ref.: Rua Dois",-23.574201,-46.426128
-4614855,"R. Cristovão Salamanca, 195","Ref.: Rua Eugenio Felix",-23.555300,-46.436100
+4614855,"R. Cristovão Salamanca, 195","Ref.: Rua Eugenio Felix -- Ee Salim Farah Maluf",-23.555300,-46.436100
 4614856,"R. Prof. Hasegawa, 100","Ref.: Rua Paina",-23.565444,-46.426682
 4614857,"R. Prof. Hasegawa, 100","Ref.: Rua Chubei Takagashi",-23.565431,-46.427004
 4614858,"R. Juá Mirim","Ref.: Estrada Do Iguatemi / Rua Sabiá Da Praia",-23.582498,-46.416322
@@ -4472,7 +4471,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 4715177,"R. Serra Da Queimada, 438","Ref.: R. Milton Santos/ R. Rio Acima",-23.528836,-46.411734
 4715178,"R. Pe. Nildo Do Amaral Júnior, 985","Ref.: R. Daniel Norcombe",-23.520876,-46.428867
 4715179,"R. Jurandir Pais Leme, 289","",-23.524288,-46.419261
-4715180,"R. Manuel Da Mota Coutinho, 135","",-23.544001,-46.400931
 4715183,"R. João De Siqueira Afonso, 529","Ref.: Rua Capitão-mor Francisco Falcão / Atrás Do Tp Da Linha 2755/10",-23.540087,-46.394513
 4715184,"R. Maciço Do Urucum, 814","Ref.: R. Catarina Cubas",-23.543077,-46.401937
 4715186,"R. Serra Das Araras, 165","Ref.: R. Da Capitação / E.e Araci Zebral Teixeira",-23.538568,-46.400890
@@ -4739,7 +4737,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 5306420,"Av. Brig. Luís Antônio, 3530","Ref.: Parada Ginasio Do Ibirapuera B_c",-23.575886,-46.657757
 5306585,"Av. Rouxinol, 200","Ref.: Av Pintassilgo",-23.602018,-46.672282
 5306607,"Parada Tutóia","Av. Brig. Luís Antônio, 2977 Ref.: Parada Tutóia B_c",-23.572236,-46.653740
-5306663,"R. Mal. Maurício Cardoso","",-23.582456,-46.655707
 5306664,"Av. Moema, 635","",-23.606599,-46.656004
 5306667,"R. Afonso Braz, 912","Ref.: Av Santo Amaro / R Jaques Felix",-23.594983,-46.672658
 5306671,"R. Mal. Maurício Cardoso, 140","Ref.: Av Pedro Alvares Cabral / R Abilio Soares",-23.581103,-46.656564
@@ -5327,10 +5324,10 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6100432,"R. Tavares Bastos, 472","Ref.: Av Pompeia - Rua Cotoxó",-23.533866,-46.687257
 6100439,"R. Des. Do Vale, 173","Ref.: R Caraibas",-23.533015,-46.683133
 6100440,"R. Caraíbas, 762","Ref.: R Cel.melo Oliveira",-23.534100,-46.683707
-6100461,"R. Apinajés, 1559","Ref.: R Dr.paulo Vieira",-23.543820,-46.684735
-6100462,"R. Apinajés, 1535","Ref.: R Havai",-23.543643,-46.684552
+6100461,"R. Apinages, 1559","Ref.: R Dr.paulo Vieira",-23.543820,-46.684735
+6100462,"R. Apinages, 1535","Ref.: R Havai",-23.543643,-46.684552
 6100463,"Av. Dr. Arnaldo, 2365","Ref.: R Cafelandia",-23.544618,-46.682832
-6100467,"R. Apinajés, 1875","Ref.: R Soledade",-23.546012,-46.686167
+6100467,"R. Apinages, 1875","Ref.: R Soledade",-23.546012,-46.686167
 6100483,"Parada Parque Fernando Costa","R. Turiassú, 840 Ref.: Av Antartica",-23.532610,-46.671212
 6100494,"R. Monte Alegre, 341","Ref.: R Turiassu",-23.533827,-46.667207
 6100495,"R. Turiassú, 241","Ref.: R Cardoso De Almeida",-23.533909,-46.665584
@@ -5351,10 +5348,10 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6114476,"R. Campevas, 404","Ref.: Rua Vanderlei",-23.538234,-46.676701
 6114481,"R. Capital Federal, 186","Ref.: R. Apinages",-23.542222,-46.682937
 6114486,"R. Vanderlei, 1602","",-23.535985,-46.681145
-6114489,"R. Apinajés, 1974","",-23.546608,-46.686787
+6114489,"R. Apinages, 1974","",-23.546608,-46.686787
 6114491,"R. Prof. João Arruda, 57","R. Prof. João Arruda, 57 Ref.: Esquina Com A Rua Cardoso De Almeida",-23.543667,-46.672384
 6114493,"Av. Pompeia, 2049","Ref.: Rua Andre Casado",-23.541467,-46.690335
-6114494,"R. Apinajés, 1053","",-23.539725,-46.681762
+6114494,"R. Apinages, 1053","",-23.539725,-46.681762
 6114495,"Pça. Jesuíno Bandeira, 97","",-23.534784,-46.695903
 6114497,"R. Heitor Penteado, 1540","Ref.: Rua Rodrigo Lobato",-23.545005,-46.692760
 6114500,"R. Tácito De Almeida, 73","Ref.: Rua Ilhéus",-23.548533,-46.674690
@@ -5382,7 +5379,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6201604,"Estr. De Perus, 42","Ref.: Obras Da Sabesp",-23.406309,-46.773347
 6201605,"Estr. De Perus, 42","Ref.: Oposto A Obra Da Sabesp - Sentido Perus",-23.406496,-46.772661
 6201667,"R. Nilo Bruzzi","R. Nilo Bruzzi Ref.: Rua José Brito Mendes",-23.419170,-46.721025
-6201676,"R. Bernardo José De Lorena, 69","Ref.: R. Francis De Castelnau",-23.406438,-46.750818
+6201676,"R. Bernardo José De Lorena, 69","Ref.: R. Francis De Castelnau",-23.406511,-46.750668
 6201678,"R. Antônio De Pádua Dias, 970","Ref.: Rua Joaquim Lopes Guimarães",-23.400433,-46.754923
 6201703,"Av. Dr. Sylvio De Campos, 719","",-23.407013,-46.762118
 6201704,"Pça. Inácia Dias, 5","Pça. Inácia Dias, 5 Ref.: Tr. Cambaratiba / R. Crispim Do Amaral",-23.404417,-46.753344
@@ -5450,6 +5447,9 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6201791,"Estr. S. Paulo/jundiaí, 1470","Ref.: R.papagaio",-23.418660,-46.755713
 6201792,"R. Francesco Mosto, 216","Ref.: R. Perla / R. Maria Felícia Malibran",-23.401932,-46.722300
 6201793,"R. Sta. Cruz, 71","Ref.: R. Perla / Av. Raimundo Pereira De Magalhães",-23.402105,-46.726119
+6201794,"R. João José De Godoi, 21","Ref.: Av. Fiorelli Peccicacco / R. João Batista Fanton",-23.405059,-46.749177
+6201795,"Av. Raimundo Pereira De Magalhães","Ref.: Nova Alça / R. Joana Pedroso Dos Santos",-23.423105,-46.727428
+6201796,"Av. Raimundo Pereira De Magalhães, 15600","Ref.: Após O Rodoanel",-23.412286,-46.732912
 6300551,"R. Alves Guimarães, 1511","R. Alves Guimarães, 1511 Ref.: R Gabriel De Brito",-23.550139,-46.682298
 6300556,"R. Amalia Noronha, 99","Ref.: R Oscar Freire",-23.550920,-46.678939
 6306742,"Av. Dra. Ruth Cardoso, 7163","Ref.: Cet",-23.564177,-46.703338
@@ -5763,7 +5763,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6607554,"R. Artur Ferreira De Abreu, 321","Ref.: Rua Maria Osório Teixeira",-23.596567,-46.768577
 6607555,"Pça. Clovis Gonçalves Cortes, 350","",-23.596612,-46.768244
 6607556,"Pça. Clovis Gonçalves Cortes, 350","",-23.596622,-46.768284
-6607563,"Ac. A Rod Raposo Tavares","Ref.: Viad. Retorno Km 19,2",-23.590312,-46.798779
+6607563,"Ac. Acesso A","Ref.: Viad. Retorno Km 19,2",-23.590312,-46.798779
 6607564,"R. Erico Veríssimo, 204","",-23.585509,-46.780759
 6607565,"R. Erico Veríssimo, 500","",-23.587919,-46.780533
 6607566,"R. Inácio Cervantes, 38","",-23.600474,-46.795398
@@ -5983,7 +5983,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6905440,"Estr. Das Lágrimas, 2083","Ref.: Rua Da Mina",-23.619573,-46.592375
 6905442,"R. Brig. Amílcar Veloso Pederneiras, 594","R. Brig. Amílcar Veloso Pederneiras, 594 Ref.: Altura Do N° 4.980 Da Av. Cursino",-23.641231,-46.610725
 6905444,"Pça. Cílio Carnelos","Pça. Cílio Carnelos Ref.: Rua Luis Gonçalves Júnior / R. Brig. Amílcar Veloso Pederneiras",-23.637924,-46.608519
-6905445,"R. Brig. Amílcar Veloso Pederneiras, 713","R. Brig. Amílcar Veloso Pederneiras, 713 Ref.: Rua Maurice Denis",-23.641546,-46.610942
 6905446,"Av. Bogaert, 351","Ref.: Av. Dep. Rubéns Granja",-23.628557,-46.598229
 6905448,"R. Br. Do Rio Prata, 166","Ref.: Rua Cônego Xavier",-23.606436,-46.595182
 6905449,"R. Aviador Barros, 186","Ref.: Rua Marquês De Lages",-23.626252,-46.607410
@@ -5999,7 +5998,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 6905466,"R. José Fernandes Caldas, 20","Ref.: Av. Francesco Del Cossa",-23.649826,-46.601590
 6905467,"R. Prof. Sylas Baltazar De Araújo, 187","Ref.: Rua Joaquim Gonçalves Andrade",-23.633059,-46.592112
 6905468,"R. Prof. Sylas Baltazar De Araújo, 241","Ref.: Rua Joaquim Gonçalves Andrade",-23.632955,-46.592687
-6905469,"Av. Dep. Rubens Granja, 311","Av. Dep. Rubens Granja, 311 Ref.: Rua Bogaert",-23.630457,-46.598667
 6905472,"R. Estevam Pedroso, 28","Ref.: Rua José Pereira Barreto",-23.641065,-46.608540
 6905473,"R. Saparas, 51","Ref.: Rua Caripura",-23.621307,-46.593515
 6905474,"R. Boicununga, 174","Ref.: Rua Boiçununga",-23.622645,-46.594600
@@ -6094,7 +6092,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 7112459,"Av. Leôncio De Magalhães, 1500","",-23.489208,-46.619043
 7112575,"Av. Água Fria, 685","Ref.: Rua Mariquinha Viana",-23.482752,-46.622386
 7112928,"R. Voluntários Da Pátria, 4275","Ref.: Av. Engº Caetano Alvares",-23.483768,-46.631177
-7112974,"R. Cons. Saraiva","Ref.: R Voluntarios Da Patria",-23.498740,-46.626949
 7112976,"Av. Cons. Moreira De Barros, 999","Ref.: Rua Afonso Schmidt/rua Marechal Hermes Da Fonseca",-23.492245,-46.633974
 7113067,"R. José De Albuquerque Medeiros, 852","Ref.: Rua Caiabu/rua Doutor Alcides Prestes",-23.479693,-46.620187
 7113072,"R. Nova Dos Portugueses, 665","Ref.: R Dos Timoneiros",-23.492415,-46.641612
@@ -6304,7 +6301,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 7313966,"Av. Do Anastácio","",-23.506157,-46.733448
 7313967,"R. Jair Afonso Inácio, 550","",-23.502693,-46.753625
 7313968,"Av. Elíseo Cordeiro De Siqueira, 625","Ref.: R. Durval Fernandes Chaves",-23.501756,-46.747834
-7404318,"Av. Morais Costa, 29","Ref.: Av. Do Oratório",-23.603221,-46.529518
+7404318,"Av. Morais Costa, 65","Ref.: Av. Do Oratório",-23.603545,-46.529553
 7404319,"Av. Morais Costa, 108","",-23.603895,-46.529821
 7404332,"Av. Do Oratório, 4948","Ref.: R Jose Antonio Fontes",-23.603236,-46.527013
 7404413,"R. Ana Clara, 708","Ref.: Rua Francisco Bueno Luis",-23.612362,-46.526971
@@ -6405,7 +6402,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 7504167,"R. Dr. Paulo Queiroz, 1080","Ref.: R Francisco De Magalhaes",-23.590011,-46.485714
 7504168,"R. Côn. Antônio Dias Pequeno, 185","Ref.: Rua Vercinio Pereira De Souza",-23.593845,-46.493392
 7504175,"R. Campo Florido, 158","Ref.: R Rochedo De Minas",-23.592786,-46.499729
-7504177,"Av. Aricanduva, 9254","Ref.: Av Ragueb Chohfi",-23.593223,-46.467940
+7504177,"Av. Aricanduva, 9254","Ref.: Av Ragueb Chohfi",-23.593211,-46.468101
 7504180,"Av. Aricanduva, 12771","Ref.: Av. Ragueb Chohfi",-23.595438,-46.465297
 7504186,"R. Monte Mandira, 276","Ref.: R Dr.paulo Queiroz",-23.589352,-46.488261
 7504193,"Av. Mateo Bei, 964","Ref.: R Cel.ernesto Duprat",-23.591694,-46.489160
@@ -6534,6 +6531,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 7504990,"R. Phobus, 323","Ref.: Rua Castor / Rua Cadência",-23.606513,-46.463450
 7504991,"R. Phobus, 358","Ref.: Rua Cadencia/rua Castor",-23.606363,-46.462968
 7504992,"R. Dione, 85","R. Dione, 85 Ref.: Esquina C/a Rua Hiperion",-23.610991,-46.473216
+7504993,"Av. Mateo Bei, 418","Ref.: Praça Carlos Januário",-23.586952,-46.490809
 7504994,"Av. Aricanduva, 12373","Ref.: Lado Oposto Condominio Flores Parque Do Carmo",-23.592655,-46.467672
 7504995,"Av. Mateo Bei, 263","Ref.: Igreja Assembleia De Deus",-23.584922,-46.491630
 7607963,"R. Criúva, 857","Ref.: R Praia De Cantibao",-23.522261,-46.432201
@@ -6716,7 +6714,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 7704218,"R. Manuel Botelho, 171","Ref.: Rua Inácio Correira - Av. Baronesa De Muritiba",-23.632625,-46.470341
 7704219,"Av. Sapopemba (estr. Do Rio Claro), 18383","Ref.: Rua Tancredo De Almeida Neves",-23.621942,-46.443437
 7704222,"R. Bento Pires Ribeiro, 146","",-23.630687,-46.447129
-7704223,"R. Ayrton Senna, 128","Ref.: Rua Bento Pires Ribeiro / Viela",-23.630626,-46.447797
+7704223,"R. Airton Senna, 128","Ref.: Rua Bento Pires Ribeiro / Viela",-23.630626,-46.447797
 7704224,"R. Flores Da Primavera, 123","",-23.628111,-46.458935
 7704225,"Av. Nova Conquista, 1900","Ref.: Parque Da Conquista",-23.619993,-46.445711
 7704226,"Av. Nova Conquista, 1900","Ref.: Parque Jardim Da Conquista",-23.619858,-46.445785
@@ -7195,9 +7193,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 8412822,"R. Mere Marie Anais De Sion, 214","Ref.: Praça Doutor Levem Vampre",-23.469340,-46.604909
 8412823,"R. Borges Ladário, 206","Ref.: R. Isaura",-23.484516,-46.602374
 8412835,"Av. Dr. Antônio Maria Laet, 1008","Ref.: R.guarajá",-23.475521,-46.599695
-8412843,"Av. Mto. Villa-lobos, 718","",-23.476350,-46.597157
-8412845,"Av. Mto. Villa-lobos, 336","",-23.478586,-46.599819
-8412846,"Av. Mto. Villa-lobos, 655","Ref.: Rua Ministro Kelli",-23.476597,-46.597655
 8412847,"Terminal Metrô Tucuruvi 2","Term. Metrô Tucuruvi 2 Ref.: Rua Paulo De Faria - Rua Paranabi - Metrô Tucuruvi",-23.480392,-46.602630
 8412848,"Terminal Metrô Tucuruvi 2","Term. Metrô Tucuruvi 2 Ref.: Rua Paranabi - Metrô Tucuruvi",-23.480291,-46.602563
 8412849,"Terminal Metrô Tucuruvi 2","Term. Metrô Tucuruvi 2 Ref.: Metrô Tucuruvi - Rua Paranati",-23.480177,-46.602478
@@ -7215,7 +7210,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 8412865,"Av. Mazzei, 1091","",-23.472507,-46.600042
 8412867,"Av. Dr. Antônio Maria Laet, 1770","Ref.: Rua Pero Vidal",-23.468232,-46.595449
 8412868,"R. Paulo De Faria, 440","Ref.: Rua Parma",-23.478161,-46.600624
-8412875,"R. Parma, 68","Ref.: Avenida Maestro Villa Lobos/rua Paulo De Faria",-23.477613,-46.599504
 8412879,"Av. Gen. Ataliba Leonel, 3752","Ref.: Rua Borges Ladário",-23.484902,-46.603757
 8412880,"Av. Gen. Ataliba Leonel, 3719","Ref.: Rua Borges Ladário/travessa Antônio Bernachi",-23.485180,-46.604051
 8412881,"R. Benjamim Pereira","Ref.: Avenida Guapira X Praça Batista Vasquez",-23.465095,-46.583785
@@ -7329,7 +7323,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 8607809,"R. Dos Igarapés, 579","Ref.: Rapiranga/rguabirobinha",-23.506598,-46.413006
 8607835,"Av. Flamingo, 40","Ref.: R Benjamim Capusso/ Rpedro Meira",-23.508777,-46.422875
 8607840,"R. Benjamim Capusso, 517","Ref.: Convento Irmãs Missionárioas Da Consolata",-23.506719,-46.424588
-8607855,"Av. Nordestina, 3372","Ref.: Travessa Luigi Marchesi- Creche Pré Escola Curuça",-23.510921,-46.428938
 8607865,"Av. Flamingo, 976","Ref.: Rua Quiruá",-23.516294,-46.419186
 8607870,"R. Ananai, 59","Ref.: Av Nordestina/ R Furriel",-23.516761,-46.423249
 8607901,"R. Pe. Vicente De Araújo, 1037","Ref.: Rua Estevão Afonso",-23.522399,-46.408021
@@ -7572,7 +7565,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 8914794,"R. Catleias, 47","Ref.: Rua Servaia",-23.491105,-46.453934
 8914796,"R. Arareva, 12","",-23.506829,-46.459178
 8914797,"R. Da. Ana Flora Pinheiro De Souza, 76","Ref.: Subprefeitura De São Miguel Paulista",-23.500267,-46.451016
-8914799,"Av. Cesar Augusto Romaro, 698","",-23.508267,-46.470867
+8914799,"Av. Cesar Augusto Romano, 698","",-23.508267,-46.470867
 8914803,"R. S. Bertoldo, 219","",-23.495966,-46.456879
 8914804,"R. S. Bertoldo, 481","Ref.: Rua Maciel Viana/rua Frei Fidelis Mota",-23.494311,-46.456487
 8914805,"Av. Maria Santana, 936","Av. Maria Santana, 936 Ref.: Na Baia Da Praça, Proximo A Rua Dríades",-23.510542,-46.447304
@@ -7825,7 +7818,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 9309378,"R. Antonieta De Morais, 628","Ref.: Próximo A Rua Eugenia De Carvalho",-23.546124,-46.526781
 9309379,"R. Dr. Edgard De Souza, 1087","Ref.: Próximo A Rua Antônio Lindouro Da Silva",-23.535549,-46.536402
 9309380,"R. José Mascarenhas, 456","Ref.: Próximo A Rua Prof.ª Julia Soares Corá",-23.539137,-46.532729
-9309381,"R. Teodoro Mascarenhas, 133","Ref.: Próximo A Travessa José Antunes De Campos",-23.541831,-46.531090
 9309384,"R. Joaquim Marra, 1711","Ref.: Av. Napoleao",-23.539453,-46.516809
 9309385,"R. Mar De Espanha, 52","Ref.: Próximoa Oa Hospital Da Vila Nhocuné",-23.543516,-46.502851
 9309386,"R. Teodoro Lorencini, 274","Ref.: Próximo A Av. Itaquera",-23.550042,-46.511473
@@ -7927,6 +7919,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 9309502,"Av. Dr. Bernardino Brito F.de Carvalho, 2630","Ref.: Rua Jarana",-23.547233,-46.503206
 9309503,"R. Dr. Edgar Garcia Vieira, 79","Ref.: Av. Marcondes De Brito / Av. Melchert",-23.535501,-46.532590
 9309504,"Av. Brasilio Pereira De Melo, 307","Ref.: Rua Dias Penteado",-23.546498,-46.516989
+9309505,"Av. Brasilio Pereira De Melo, 90","Ref.: Av. Valdemar Carlos Pereira",-23.544680,-46.516919
 9412250,"R. Alonso Peres, 598","Ref.: R Carlos Calvo",-23.487517,-46.568484
 9412251,"R. Alonso Peres, 491","Ref.: R Batalha Do Jatai",-23.488488,-46.569187
 9412268,"R. Geolândia, 565","Ref.: R. Alves Porto / R. Eurico Sodre",-23.488727,-46.582015
@@ -8084,6 +8077,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 9505677,"Av. Vila Ema, 110","Ref.: Ruacananéia",-23.578169,-46.575031
 9505678,"Av. Vila Ema, 137","Ref.: Ruamadrid",-23.578151,-46.574719
 9505679,"R. Dr. Vicente Giacaglini, 704","Ref.: Rua Industrial",-23.601155,-46.568338
+9505680,"R. Granito, 114","Ref.: Rua Dos Municípios",-23.608601,-46.555010
 9600660,"R. Prof. José Horácio Meirelles Teixeira, 250","Ref.: R Critios",-23.613764,-46.731334
 9600683,"R. Prof. José Horácio Meirelles Teixeira, 1041","Ref.: R Drluiz Migliano",-23.613287,-46.741788
 9600690,"Av. Dr. João Guimarães, 445","Ref.: Av Engsaraiva De Oliveira",-23.609723,-46.748773
@@ -9811,7 +9805,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 160010041,"R. Prof. Guilherme Belfort Sabino, 709","Ref.: R Joao Faustino/ R Jose Homero Roxo",-23.672052,-46.680700
 160010042,"R. Prof. Guilherme Belfort Sabino, 954","Ref.: R Joao Franco Oliveira/ R Francisco De Marco",-23.669884,-46.681279
 160010043,"R. Prof. Guilherme Belfort Sabino, 1295","R. Prof. Guilherme Belfort Sabino, 1295 Ref.: Rua Vito Bovino",-23.667390,-46.680016
-160010044,"R. Prof. Guilherme Belfort Sabino, 1346","R. Prof. Guilherme Belfort Sabino, 1346 Ref.: Rua Osman Fonseca",-23.667012,-46.679747
 160010049,"Av. Yervant Kissajikian, 750","Ref.: Av Joao Batista Di Vitoriano/ R Vicente Pereira De Assuncao",-23.668717,-46.673015
 160010050,"Av. João Batista Di Vitoriano, 176","Ref.: R Pedro Rendon/ R Inacio Xavier",-23.669986,-46.673500
 160010051,"Av. João Batista Di Vitoriano, 197","Ref.: R Pedro Rendon/ R Inacio Xavier",-23.670312,-46.673500
@@ -10301,13 +10294,13 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 190013127,"R. João Machado De Oliveira, 98","Ref.: R Engenheiro Jose Maria Da Silva Velho/ R Macinhata Do Vouga",-23.674158,-46.783617
 190013128,"R. Waldemar Ortega, 333","Ref.: R Toyomi Suyama/ R Falkenberg",-23.675281,-46.783887
 190013129,"R. Sidney André Dos Santos, 129","Ref.: R Henrique Sam Mindlin/ R Waldemar Ortega",-23.675969,-46.783086
-190013130,"R. Henrique San Mindlin, 1301","R. Henrique San Mindlin, 1301 Ref.: R Antonio Sebastiao Da Costa/ R Sidney A Dos Santos",-23.676272,-46.783034
-190013131,"R. Henrique San Mindlin, 1331","Ref.: R Antonio Sebastiao Da Costa/ R Peridoto",-23.676576,-46.783348
-190013132,"R. Henrique San Mindlin, 1667","Ref.: R Jade/ R Valdez",-23.679203,-46.783567
-190013133,"R. Henrique San Mindlin, 1670","Ref.: R Jade/ R Valdez",-23.679344,-46.783566
-190013134,"R. Henrique San Mindlin, 1819","Ref.: R Antonio Garcia Rosa/ R Esmoriz",-23.680090,-46.782554
-190013135,"R. Henrique San Mindlin, 1988","Ref.: R Esmoriz/ R Joao Robalo",-23.680185,-46.781001
-190013136,"R. Henrique San Mindlin, 2015","Ref.: R Esmoriz/ R Joao Robalo",-23.680154,-46.780785
+190013130,"R. Henrique Sam Mindlin, 1301","R. Henrique Sam Mindlin, 1301 Ref.: R Antonio Sebastiao Da Costa/ R Sidney A Dos Santos",-23.676272,-46.783034
+190013131,"R. Henrique Sam Mindlin, 1331","Ref.: R Antonio Sebastiao Da Costa/ R Peridoto",-23.676576,-46.783348
+190013132,"R. Henrique Sam Mindlin, 1667","Ref.: R Jade/ R Valdez",-23.679203,-46.783567
+190013133,"R. Henrique Sam Mindlin, 1670","Ref.: R Jade/ R Valdez",-23.679344,-46.783566
+190013134,"R. Henrique Sam Mindlin, 1819","Ref.: R Antonio Garcia Rosa/ R Esmoriz",-23.680090,-46.782554
+190013135,"R. Henrique Sam Mindlin, 1988","Ref.: R Esmoriz/ R Joao Robalo",-23.680185,-46.781001
+190013136,"R. Henrique Sam Mindlin, 2015","Ref.: R Esmoriz/ R Joao Robalo",-23.680154,-46.780785
 190013138,"R. Agnus Dei, 70","Ref.: R Vitor Bastos/ R Antonio Garcia Rosa",-23.680802,-46.782796
 190013139,"R. João Robalo, 470","Ref.: R Rosario Scamardi/ Vel C",-23.682136,-46.781343
 190013141,"R. João Robalo, 785","R. João Robalo, 785 Ref.: Vel Quatro/ R Benedito De Barros",-23.684703,-46.782212
@@ -10317,8 +10310,8 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 190013147,"R. Garcia Orta, 20","Ref.: R Bernardo Gomes De Brito/ R Antonio Jose Patricio",-23.683622,-46.789389
 190013148,"R. Afonso Sanches, 151","Ref.: R Benedito De Barros/ R Batalha Reis",-23.682011,-46.787322
 190013149,"R. Garcia De Toledo, 1","Ref.: R Gregorio Da Fonseca/ R Candido Lusitano",-23.681572,-46.784597
-190013150,"R. Henrique San Mindlin, 567","Ref.: R Alcides De Paiva Monteiro/ R Rosario Scamardi",-23.678709,-46.778581
-190013151,"R. Henrique San Mindlin, 556","Ref.: R Alcides De Paiva Monteiro/ R Rosario Scamardi",-23.678609,-46.778428
+190013150,"R. Henrique Sam Mindlin, 567","Ref.: R Alcides De Paiva Monteiro/ R Rosario Scamardi",-23.678709,-46.778581
+190013151,"R. Henrique Sam Mindlin, 556","Ref.: R Alcides De Paiva Monteiro/ R Rosario Scamardi",-23.678609,-46.778428
 190013152,"R. Abílio Cesar, 268","Ref.: R Mauricio Adler/ R Abigail Maia",-23.679718,-46.776479
 190013153,"R. Abílio Cesar, 212","Ref.: R Mauricio Adler/ R Maiorca",-23.680012,-46.776714
 190013154,"R. Abílio Cesar, 994","Ref.: R Joao Jose Rodrigues Junior/ R Durval Furtado De Melo",-23.686379,-46.780108
@@ -10342,10 +10335,10 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 190013380,"R. Feitiço Da Vila, 690","",-23.686829,-46.797114
 190013381,"R. Feitiço Da Vila, 135","Ref.: R Cortegaca/ R Luar Do Sertao",-23.686062,-46.792290
 190013382,"R. Feitiço Da Vila, 86","Ref.: R Da Moenda Velha/ Av Da Moenda Velha",-23.685813,-46.791691
-190013386,"R. Henrique San Mindlin, 39","Ref.: R Damasco/ Av Comendador Sant Anna",-23.675994,-46.774319
-190013387,"R. Henrique San Mindlin, 192","Ref.: R Oscar Paes De Lira Salgado/ R Doutor Humberto Pascale",-23.676664,-46.775722
-190013388,"R. Henrique San Mindlin, 337","Ref.: Tr Teodoro De Tarso/ Tr Roberto Montenegro",-23.677841,-46.776404
-190013389,"R. Henrique San Mindlin, 1812","Ref.: R Danville/ R Turquesa",-23.676533,-46.780734
+190013386,"R. Henrique Sam Mindlin, 39","Ref.: R Damasco/ Av Comendador Sant Anna",-23.675994,-46.774319
+190013387,"R. Henrique Sam Mindlin, 192","Ref.: R Oscar Paes De Lira Salgado/ R Doutor Humberto Pascale",-23.676664,-46.775722
+190013388,"R. Henrique Sam Mindlin, 337","Ref.: Tr Teodoro De Tarso/ Tr Roberto Montenegro",-23.677841,-46.776404
+190013389,"R. Henrique Sam Mindlin, 1812","Ref.: R Danville/ R Turquesa",-23.676533,-46.780734
 190013390,"R. Eng. José Maria Da Silva Velho, 309","Ref.: R Fargo/ R Joao Machado De Oliveira",-23.673835,-46.784929
 190013391,"R. Eng. José Maria Da Silva Velho, 290","Ref.: R Fargo/ R Joao Machado De Oliveira",-23.673842,-46.785048
 190013392,"R. Eng. José Maria Da Silva Velho, 120","Ref.: Vel Dois/ R Macinhata Do Vouga",-23.673775,-46.786716
@@ -11155,7 +11148,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 230009663,"R. Frederico René De Jaegher, 1451","Ref.: R Francisco Carvalho De Andrade/ R El Ferrol",-23.724452,-46.710251
 230009664,"R. Frederico René De Jaegher, 1502","Ref.: R Francisco Carvalho De Andrade/ R El Ferrol",-23.724657,-46.710852
 230009665,"R. Rubem Souto De Araújo, 1550","Ref.: R Hilario Ascabusi/ Pc Cristina Boemer Roschel",-23.744949,-46.707808
-230009666,"R. Alfonsina Storni, 63","R. Alfonsina Storni, 63 Ref.: R Domingos Faustino Sarmiento/ R Edward Bellamy",-23.744164,-46.709680
 230009667,"R. Alfonsina Storni, 27","R. Alfonsina Storni, 27 Ref.: R Domingos Faustino Sarmiento/ R Edward Bellamy",-23.744507,-46.709782
 230009694,"Terminal Grajaú","Term. Grajaú Ref.: R Alexander Borodin/ R Francesco Geminiani -- Terminal Grajaú - Pmv 26",-23.737713,-46.697944
 230009695,"Terminal Grajaú","Term. Grajaú Ref.: R Alexander Borodin/ R Francesco Geminiani -- Terminal Grajaú - Pmv 27",-23.737610,-46.697859
@@ -12076,8 +12068,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 290001225,"Estr. Do Sabão, 819","Ref.: R Saldanha De Oliveira/ R Amaniutuba",-23.475153,-46.698723
 290001227,"Estr. Do Sabão, 992","Ref.: R Dr. Moacir Cestari/ R Pe. Jose Materni",-23.473623,-46.698025
 290001228,"Estr. Do Sabão, 1103","Ref.: R Saldanha De Oliveira/ R Jose Antoniolli",-23.472714,-46.698175
-290001229,"Estr. Do Sabão, 1172","Ref.: R Domingos Francisco Lisboa/ R Dr. Moacir Cestari",-23.472154,-46.698127
-290001230,"Estr. Do Sabão, 1353","Ref.: R. Domingos Francisco Lisboa / R. Prof.viveiros Raposo - Pátio Do Metrô",-23.470494,-46.698224
+290001229,"Estr. Do Sabão, 1152","Ref.: R Domingos Francisco Lisboa/ R Dr. Moacir Cestari",-23.472154,-46.698127
 290001231,"Estr. Do Sabão, 712","Ref.: R Raulino Galdino Da Silva/ R Amaniutuba",-23.477273,-46.699783
 290001232,"Estr. Do Sabão, 516","Ref.: R Joao Teixeira Alvares/ Av Michihisa Murata",-23.477627,-46.700077
 290001234,"R. Raulino Galdino Da Silva, 63","Ref.: R Gercino Garcia Do Nascimento/ R Sem Nome",-23.477597,-46.700594
@@ -12433,7 +12424,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 300009521,"R. Amazonas Marcondes, 159","Ref.: R Clarissa/ R Clotilde Macedo",-23.753538,-46.668430
 300009522,"R. Clarissa, 23","R. Clarissa, 23 Ref.: R Marcelino Nogueira Junior/ R Amazonas Marcondes",-23.753109,-46.670514
 300009523,"R. Clarissa","R. Clarissa Ref.: R Marcelino Nogueira Junior/ R Amazonas Marcondes",-23.752921,-46.670698
-300009524,"R. Sebastião Fernandes Camacho","R. Sebastião Fernandes Camacho Ref.: R Antonio Lopes De Medeiros/ R Francisco Correa De Lemos",-23.753577,-46.670861
 300009528,"Av. Da. Belmira Marin, 3601","Ref.: R Adelia Da Silva Mendes/ R Jose Julio Mendes",-23.753732,-46.680617
 300009531,"Av. Da. Belmira Marin, 3355","Ref.: R Piraju/ R Sao Jose Do Rio Preto",-23.752978,-46.684095
 300009532,"Av. Da. Belmira Marin, 3412","Ref.: R Piraju/ R Sao Jose Do Rio Preto",-23.753133,-46.684852
@@ -12624,7 +12614,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 310008354,"R. Luís Matheus, 1920","Ref.: R Santana Do Rio Preto/ R Aldeia Maria",-23.558983,-46.421361
 310008357,"Estr. Iguatemi, 224","Ref.: R Granadilha/ Est Jau -- Estr. Nossa Senhora Da Fonte (oposto)",-23.560042,-46.415321
 310008358,"Estr. Iguatemi","Ref.: R Granadilha/ R Cuiate",-23.559706,-46.413317
-310008360,"R. Da Passagem Funda, 654","Ref.: Tr Doutor Calvino Mainieri/ R Marmelo",-23.557846,-46.410240
+310008360,"R. Da Passagem Funda, 753","Ref.: Rua Francisco Bajarte",-23.557846,-46.410240
 310008362,"R. Da Passagem Funda","Ref.: R Professor Tadeu/ R Gil De Siqueira",-23.556009,-46.412016
 310008363,"R. Da Passagem Funda, 72","Ref.: R Engenheiro Ernani Cotrin/ R Jose Garcia Braga",-23.553451,-46.413617
 310008364,"R. Da Passagem Funda, 1003","Ref.: R Engenheiro Ernani Cotrin/ R Jose Garcia Braga",-23.552983,-46.413532
@@ -13717,7 +13707,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 370010249,"R. Dos Comerciários, 174","R. Dos Comerciários, 174 Ref.: Rua Anita Costa",-23.647462,-46.638955
 370010252,"R. Anita Costa","Ref.: Rua Dos Comerciarios",-23.647617,-46.639089
 370010253,"R. Anita Costa","R. Anita Costa Ref.: Rua Dos Comerciarios",-23.647329,-46.638994
-370010256,"R. Nelson Fernandes, 247","R. Nelson Fernandes, 247 Ref.: Rua Anita Costa",-23.646709,-46.638776
 370010258,"R. Dos Jornalistas","R. Dos Jornalistas Ref.: R Nelson Fernandes/ R Onze De Fevereiro -- Carnes Gran Boi",-23.645936,-46.639717
 370010259,"R. Gen. Manoel Vargas, 215","Ref.: R Onze De Fevereiro/ R Nelson Fernandes",-23.646751,-46.636975
 370010260,"R. Gen. Manoel Vargas","Ref.: R Onze De Fevereiro/ R General Manuel Vargas",-23.646380,-46.636930
@@ -14621,7 +14610,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 430002938,"Av. Oliveira Freire, 1000","Ref.: Rua Monsenhor Lourenco Giordano",-23.484580,-46.425738
 430002939,"Av. Oliveira Freire, 1081","Ref.: Rua Monsenhor Lourenco Giordano",-23.484409,-46.425099
 430002941,"Av. Oliveira Freire, 1651","Ref.: Rua Tujumirim",-23.484042,-46.419324
-430002942,"Av. Oliveira Freire, 1902","Ref.: Rua Erva De Santa Luzia",-23.484017,-46.417743
+430002942,"Av. Oliveira Freire, 1808","Ref.: Rua Erva De Santa Luzia",-23.484017,-46.417743
 430002943,"Av. Oliveira Freire, 1979","Ref.: Rua Cereja",-23.483880,-46.416336
 430002948,"Av. Prof. Alípio De Barros, 330","Ref.: R Estela Azul/ R Das Dunas",-23.490019,-46.415214
 430002949,"Av. Prof. Alípio De Barros, 269","Ref.: R Carlo Bibiena/ Av Estela Da Noite",-23.490529,-46.415426
@@ -15034,7 +15023,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 460008223,"R. Aquarela Do Brasil","R. Aquarela Do Brasil Ref.: R Verbos Do Amor/ R Sol De Primavera",-23.552493,-46.425591
 460008224,"R. Fascinação, 34","Ref.: R Cancao Brasileira/ R Aguas De Marco",-23.553137,-46.429141
 460008225,"R. Fascinação","R. Fascinação Ref.: R Nobreza/ R Sal Da Terra",-23.553712,-46.427652
-460008226,"R. Jardim Tamoio, 1732","Ref.: R Luis Mateus/ R Aquarela Brasileira",-23.551409,-46.425914
+460008226,"R. Jardim Tamoio, 1732","Ref.: R Luis Mateus/ R Aquarela Brasileira -- Ee Conjunto Habitacional Itaquera",-23.551409,-46.425914
 460008227,"R. Jardim Tamoio, 1738","Ref.: Rua Aquarela Do Brasil / Rua Luis Mateus",-23.551414,-46.425610
 460008230,"R. Frei Antônio Faggiano, 129","Ref.: R Professora Lucila Cerqueira/ R Luis Mateus",-23.550817,-46.427002
 460008231,"R. Frei Antônio Faggiano, 194","Ref.: R Professora Lucila Cerqueira/ Vel Dois",-23.550888,-46.427489
@@ -16366,6 +16355,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 560009227,"R. Duarte Antônio Mourão, 31","Ref.: R Balneario Sao Jose/ R Quatro",-23.768870,-46.724586
 560009228,"R. Balneário São José, 939","Ref.: Ac Gaivota Cinza",-23.767319,-46.723436
 560009230,"Av. Sen. Teotônio Vilela, 10960","Ref.: Ac Anum Preto/ Pc Do Trabalhador",-23.769899,-46.718105
+560009231,"Satélite Ariel C/B","Av. Sen. Teotônio Vilela, 8924 Ref.: R Amaro Alves Do Rosario/ R Arcelina Teixeira Da Silva",-23.773559,-46.720810
 560009232,"Satélite Ariel B/C","Av. Sen. Teotônio Vilela, 8787 Ref.: R Amaro Alves Do Rosario/ R Arcelina Teixeira Da Silva",-23.773112,-46.720299
 560009233,"Teixeira Da Silva","R. Arcelina Teixeira Da Silva, 3 Ref.: R Satelite Ariel/ R Satelite Dioneia",-23.771652,-46.718863
 560009235,"R. Arcelina Teixeira Da Silva, 227","Ref.: R Alfonso Lecadre/ R Bartolomeu Rampini",-23.770569,-46.717209
@@ -17014,12 +17004,12 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 610016899,"R. Cardoso De Almeida, 1221","Ref.: R Bartira/ R Caiubi",-23.540980,-46.670613
 610016900,"R. Cardoso De Almeida, 1489","Ref.: R Professor Joao Arruda/ Tr Alto Das Perdizes",-23.542878,-46.672116
 610016901,"R. Cardoso De Almeida, 1538","Ref.: R Professor Joao Arruda/ Tr Alto Das Perdizes",-23.543309,-46.672632
-610016902,"R. Apinajés, 1100","Ref.: R Bernardo Da Veiga/ Av Professor Alfonso Bovero",-23.540042,-46.682066
+610016902,"R. Apinages, 1100","Ref.: R Bernardo Da Veiga/ Av Professor Alfonso Bovero",-23.540042,-46.682066
 610016904,"R. Apiacas, 804","Ref.: R Ministro Gastao Mesquita/ R Wanderley",-23.538657,-46.679714
 610016905,"R. Apiacas, 489","Ref.: R Caiubi/ R Bartira",-23.536066,-46.677889
 610016906,"R. Caiubi, 1061","R. Caiubi, 1061 Ref.: R Iperoig/ R Apiacas",-23.536788,-46.677243
 610016907,"R. Vanderlei, 1392","Ref.: R Apinajes/ R Apiacas",-23.537134,-46.679366
-610016910,"R. Apinajés, 633","Ref.: R Wanderley/ R Caiubi",-23.536520,-46.679384
+610016910,"R. Apinages, 633","Ref.: R Wanderley/ R Caiubi",-23.536520,-46.679384
 610016912,"R. Caiowaa, 371","Ref.: R Bartira/ R Joao Ramalho",-23.532393,-46.679201
 610016913,"R. João Ramalho, 1395","Ref.: R Ermelinda Americano/ R Aimbere",-23.532442,-46.678250
 610016915,"R. João Ramalho, 1143","Ref.: R Apiacas/ R Apinajes",-23.533658,-46.676402
@@ -17157,12 +17147,9 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 620003232,"R. Violeta Silvestre, 128","Ref.: R Sem Denominacao/",-23.412780,-46.747881
 620003233,"R. Principal, 9","Ref.: R Canada/ R Dinamarca",-23.416133,-46.747485
 620003234,"R. Recanto Dos Humildes, 22","R. Recanto Dos Humildes, 22 Ref.: R. Antule Rosa - Tv. Das Camélias",-23.413479,-46.749955
-620003264,"Av. Raimundo Pereira De Magalhães","Ref.: Rua Sem Nome -- Sent. Rodoanel Mario Covas",-23.414999,-46.731872
 620003265,"Av. Raimundo Pereira De Magalhães, 15646","Ref.: Próx. Pedreira Juruaçu",-23.410996,-46.734006
-620003266,"Av. Raimundo Pereira De Magalhães, 14000","Ref.: Construcap Pedreira (via Eduard Kirst)",-23.419397,-46.730290
 620003267,"Av. Raimundo Pereira De Magalhães, 14000","Ref.: Construcap Pedreira (via Eduard Kirst)",-23.419298,-46.730623
 620003268,"Av. Raimundo Pereira De Magalhães, 15000","Ref.: Est Di Sandro",-23.421974,-46.728699
-620003269,"Av. Raimundo Pereira De Magalhães, 14999","Ref.: Estrada Botuquara",-23.421887,-46.728568
 620003295,"R. Júlio Maciel, 386","Ref.: Tv Vitorio Pellini/ R Antonio Freire De Menezes",-23.411280,-46.752212
 620003298,"Estr. Do Mestre, 38","Estr. Do Mestre, 38 Ref.: Rua Doutor Sergio Correa/rua Flor",-23.419680,-46.716993
 620003299,"Estr. Do Mestre, 7","Ref.: Estr Do Mestre/ R Sem Nome",-23.420859,-46.716681
@@ -17306,7 +17293,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 640000166,"Av. Agenor Couto De Magalhães, 972","Ref.: R Sem Nome/ Rod Dos Bandeirantes",-23.476578,-46.739873
 640000167,"Av. Agenor Couto De Magalhães, 595","Ref.: R Antonio Augusto Tavares Sebilha/ Rod Dos Bandeirantes",-23.479875,-46.740821
 640000168,"Av. Agenor Couto De Magalhães, 551","Ref.: R S Francisco De Borja/ R Prf. Ferreira Da Silva",-23.480263,-46.740959
-640000169,"Av. Agenor Couto De Magalhães, 319","Ref.: R Maria Lucia Duarte/ R Prf. Ferreira Da Silva",-23.482213,-46.740991
+640000169,"Av. Agenor Couto De Magalhães, 335","Ref.: R Maria Lucia Duarte/ R Prf. Ferreira Da Silva",-23.482213,-46.740991
 640000170,"Av. Agenor Couto De Magalhães, 310","Ref.: R Prf. Ferreira Da Silva/ R Maria Lucia Duarte",-23.482473,-46.740866
 640000171,"Av. Agenor Couto De Magalhães, 139","Ref.: R Joanesia/ Av Mutinga",-23.483991,-46.740728
 640000172,"Av. Mutinga, 1740","Ref.: Av Agenor Couto De Magalhaes/ R Luis Cunha",-23.484141,-46.742393
@@ -17730,7 +17717,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 660010669,"R. José Porfírio De Souza","R. José Porfírio De Souza Ref.: R Jose Fioravante/ R Engenheiro Hugo Takahashi -- Mercado Minipreço/",-23.600869,-46.783980
 660010670,"R. José Porfírio De Souza, 996","R. José Porfírio De Souza, 996 Ref.: R Jose Fioravante/ R Engenheiro Hugo Takahashi",-23.600469,-46.784179
 660010672,"Av. Circular, 116","Ref.: R A/ R B",-23.595633,-46.776909
-660010673,"Av. Circular","Av. Circular Ref.: Rua A/ Rua B -- Rua D",-23.598953,-46.776187
 660010674,"Av. Circular","Ref.: Rua C/ R D",-23.598678,-46.774672
 660010675,"Av. Circular","Ref.: Rua D/ R A",-23.596244,-46.776397
 660010676,"Pça. Festa Das Luzes, 4415","Pça. Festa Das Luzes, 4415 Ref.: Av Engenheiro Heitor Antonio Eiras Garcia/ R Pascoal Zullino",-23.590015,-46.770024
@@ -17804,7 +17790,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 670009821,"Av. S. João, 588","Ref.: Av Ipiranga/ R Dom Jose De Barros",-23.542626,-46.639652
 670010078,"Vieira De Carvalho","Pça. Da República, 365 Ref.: Av. Vieira De Carvalho / R. Do Arouche",-23.542872,-46.643455
 670010079,"R. Mq. De Itu, 284","Ref.: R Amaral Gurgel/ R Rego Freitas",-23.543781,-46.647063
-670010133,"Parada Araujo","Pça. Da República Ref.: Av Ipiranga/ R Araujo",-23.544576,-46.643782
+670010133,"Parada Araujo","Pça. Da República, 119 Ref.: Av Ipiranga/ R Araujo",-23.544576,-46.643782
 670010530,"Vitoria B/C","Av. S. João, 1077 Ref.: R Vitoria/ Al Barao De Campinas",-23.540545,-46.643624
 670012731,"Parada 3 - Theatro Municipal","Pça. Ramos De Azevedo Ref.: Vd. Do Chá / Pça. Ramos De Azevedo",-23.545570,-46.638378
 670012734,"Pça. Júlio Mesquita","Ref.: R Aurora/ R Vitoria",-23.540800,-46.642992
@@ -19176,7 +19162,6 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 750006125,"Av. Adélia Chohfi, 704","Ref.: Av Sapopemba/ R Dirceu Coelho",-23.613353,-46.476750
 750006126,"Av. Mateo Bei, 3484","Ref.: R Doutor Felice Buscaglia/ R Ernesto Manograsso",-23.610864,-46.476386
 750006127,"Av. Mateo Bei, 3419","Ref.: R Doutor Felice Buscaglia/ R Ernesto Manograsso",-23.610315,-46.476571
-750006128,"Av. Mateo Bei, 3371","Av. Mateo Bei, 3371 Ref.: R Doutor Felice Buscaglia/ R Ernesto Manograsso",-23.610011,-46.476786
 750006129,"Av. Mateo Bei, 3244","Ref.: R Doutor Felice Buscaglia/ R Doutor Edmur Whitaker",-23.609144,-46.477522
 750006130,"Av. Mateo Bei, 3247","Ref.: R Doutor Felice Buscaglia/ R Doutor Edmur Whitaker",-23.609027,-46.477473
 750006131,"Av. Mateo Bei, 3096","Ref.: R Doutor Edmur Whitaker/ R Francisco Cordelli",-23.607854,-46.478384
@@ -21176,7 +21161,7 @@ stop_id,"stop_name","stop_desc",stop_lat,stop_lon
 890004493,"R. Jaime Barcelos, 535","Ref.: R Auri De Carin/ Av Afonso Lopes De Baiao - Ee. Tide Setubal",-23.501436,-46.448866
 890004542,"R. El Rey, 375","Ref.: R Equatorial/ R Clarear",-23.510681,-46.472786
 890004543,"R. El Rey, 376","Ref.: R Lua Cheia/ R Equatorial",-23.510485,-46.472632
-890004544,"Av. Cesar Augusto Romaro, 487","Ref.: R Cristiano Otoni/ Av Manoel Dos Santos Braga",-23.508086,-46.470556
+890004544,"Av. Cesar Augusto Romano, 487","Ref.: R Cristiano Otoni/ Av Manoel Dos Santos Braga",-23.508086,-46.470556
 890004545,"Av. Augusto Antunes, 128","Ref.: R Elias Bedran/ R Mario Pati",-23.508756,-46.468294
 890004546,"Av. Manoel Dos Santos Braga, 1223","Av. Manoel Dos Santos Braga, 1223 Ref.: R Conceicao De Itagua/ Av Augusto Antunes",-23.507905,-46.468218
 890004547,"Av. Augusto Antunes, 334","Ref.: R Elias Bedran/ Av Henrique Franco",-23.510447,-46.468401
