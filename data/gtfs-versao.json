@@ -1,11 +1,11 @@
 {
   "fonte": "Mobility Database (mdb-8)",
-  "baixadoEm": "2026-12-22T13:23:21.128Z",
-  "hash": "1b090fa2d867e021367060029137ea4d0b5d200c9cfc5644fdb66418acf71222",
+  "baixadoEm": "2026-12-29T14:27:00.968Z",
+  "hash": "2c8fbb134ab2355d76664ed9e8dc3b03218cff02488054feadd08b6586517bed",
   "validoAte": "2027-07-01",
   "totais": {
-    "linhas": 1367,
-    "paradas": 22273,
+    "linhas": 1365,
+    "paradas": 22225,
     "viagens": 2246
   }
 }
